@@ -24,9 +24,12 @@
         </div>
 
         <!-- TODO 2B: Tự viết thêm ô Password (id="login-password", type="password", required) -->
-
+        <div class="form-group">
+          <label for="login-password">Password</label>
+          <input id="login-password" type="password" class="form-input" minlength=6 placeholder="********" required>
+        </div>
         <button type="submit" class="btn btn-red" style="width:100%;margin-top:6px;">
-          Sign in
+          Log in
         </button>
 
         <p id="auth-msg" class="auth-msg" role="status"></p>
